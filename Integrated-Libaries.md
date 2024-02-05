@@ -1,5 +1,8 @@
-## Standart libs
+## Standart libs:
 All standart **Python** modules are integrated
 
 ## Modules (Libs) added by us:
 - nbtlib
+
+## Adding additional libaries:
+To add additional libraries, simply copy them to the `./plugins/spython/libs` folder
