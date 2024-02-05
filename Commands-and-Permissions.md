@@ -1,2 +1,3 @@
 - `/executepython <scriptpath>`: Executes a Python script on the server.
   - Permission: `spython.executepython`
+  - If the scripts are in the Spython `script` folder, they will be listed in the tab completer
