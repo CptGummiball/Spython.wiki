@@ -5,4 +5,4 @@ All standart **Python** modules are integrated
 - [nbtlib](https://pypi.org/project/nbtlib/)
 
 ## Adding additional libaries:
-To add additional libraries, simply copy them to the `./plugins/spython/libs` folder
+To add additional libraries, simply copy them to the `./plugins/spython/libaries` folder
