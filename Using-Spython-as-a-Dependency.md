@@ -28,4 +28,7 @@ import org.cptgum.spython.PythonExecutor;
 String scriptPath = "example_script.py";
 PythonExecutor.executeScript(scriptPath, arg1, arg2, arg3);
 ````
+
+NOTES:
 - Ensure Spython is added as a Maven dependency and/or present in the plugins folder for your Spigot server.
+- If additional libraries are needed to run a script, make sure your plugin copies them to the `./plugins/spython/libs folder`
