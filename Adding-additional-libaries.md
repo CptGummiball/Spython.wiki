@@ -1,0 +1,1 @@
+To add additional libraries, simply copy them to the `./plugins/spython/libs` folder
