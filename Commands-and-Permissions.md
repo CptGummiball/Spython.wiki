@@ -1,0 +1,2 @@
+- `/executepython <scriptpath>`: Executes a Python script on the server.
+  - Permission: `spython.executepython`
