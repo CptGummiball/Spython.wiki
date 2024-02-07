@@ -22,6 +22,7 @@ def main(java_args):
 | :-------- | :------- | :------------------------- |
 | `String` | `data_bridge.getServerIP()` | Get ServerIP |
 | `List` | `data_bridge.getOnlinePlayers()` | Get online Players |
+
 ### Player Data
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
@@ -30,11 +31,14 @@ def main(java_args):
 | `double` | `data_bridge.getPlayerHealth(String playerName)` | Get Players Health |
 | `Int` | `data_bridge.getPlayerFoodLevel(String playerName)` | Get Players Food Level |
 | `float` | `data_bridge.getPlayerExperience(String playerName)` | Get Players EXP |
+
 ### Inventories
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `List<String>` | `data_bridge.getPlayerInventoryItems(String playerName)` | Get Items in Players Inventory |
-| `List<ItemStack>` | `data_bridge.getPlayerInventoryData(String playerName)` | Get ItemStack Data (Includes Meta and Value) |
+| `List<String>` | `data_bridge.getPlayerInventoryItems(String playerName)` | Get Inventory as simple List without further data |
+| `List<ItemStack>` | `data_bridge.getPlayerInventoryData(String playerName)` | Get Inventory as ItemStack Data |
+| `List<String>` | `data_bridge.getPlayerInventoryNBT(String playerName)` | Get Inventory as NBT String |
+
 ### Scoreboards
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
