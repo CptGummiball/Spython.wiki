@@ -80,7 +80,7 @@ data_bridge.getPlayerExperience(playerName)
 | `List<ItemStack>` | `data_bridge.getPlayerInventoryData(playerName)` | Get Player Inventory as ItemStack Data |
 | `List<String>` | `data_bridge.getPlayerInventoryNBT(playerName)` | Get Player Inventory as NBT String |
 | `List<String>` | `data_bridge.getChestInventoryItems(x, y, z, worldName)` | Get Chest Inventory as simple List without further data |
-| `List<ItemStack>` | `data_bridge.getChestInventoryData(x, y, z, worldName)` | Get Player Inventory as ItemStack Data |
+| `List<ItemStack>` | `data_bridge.getChestInventoryData(x, y, z, worldName)` | Get Chest Inventory as ItemStack Data |
 | `List<String>` | `data_bridge.getChestInventoryNBT(x, y, z, worldName)` | Get Chest as NBT String |
 #### Example outputs
 data_bridge.getPlayerInventoryItems(playerName) | data_bridge.getChestInventoryItems(x, y, z, worldName)
@@ -106,7 +106,7 @@ data_bridge.getPlayerInventoryNBT(playerName) | data_bridge.getChestInventoryNBT
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `Int` | `data_bridge.getPlayerScore(playerName, objectiveName)` | Get Score from Scoreboard as integer |
-| `Int` | `data_bridge.getAllScoreboards()` | Get a List of all Scoreboards |
+| `List<String>` | `data_bridge.getAllScoreboards()` | Get a List of all Scoreboards |
 #### Example outputs
 data_bridge.getPlayerScore(playerName, objectiveName)
 ````
