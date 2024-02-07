@@ -19,6 +19,8 @@ def main(java_args):
 **NOTE:**  _Unlike other types that focus on data retrieval, the "function" type is intended to execute server-side actions. These actions can range from changing the weather, altering time, or performing other dynamic functionalities._
 
 ### Server Data
+Access essential server information such as IP address, port, full address, online player list, and the server Message of the Day (Motd).
+
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `String` | `data_bridge.getServerIP()` | Get Server IP |
@@ -50,6 +52,8 @@ Best Server ever!!!
 ````
 
 ### Player Data
+Retrieve detailed information about players, including their position, gamemode, health, food level, experience points (EXP), and inventory data. Perform actions such as teleporting players, kicking, and banning them.
+
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `List<Double>` | `data_bridge.getPlayerPosition(playerName)` | Get Player Postition |
@@ -87,6 +91,8 @@ data_bridge.getPlayerExperience(playerName)
 ````
 
 ### Inventories
+Explore player and chest inventories with functions that provide a simple list of items, detailed ItemStack data, and NBT (Named Binary Tag) strings. This functionality allows you to inspect and manage inventory contents.
+
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `List<String>` | `data_bridge.getPlayerInventoryItems(playerName)` | Get Player Inventory as simple List without further data |
@@ -116,6 +122,8 @@ data_bridge.getPlayerInventoryNBT(playerName) | data_bridge.getChestInventoryNBT
 ````
 
 ### Scoreboards
+Interact with player scoreboards by retrieving individual scores for a specified player and objective. Additionally, get a list of all available scoreboards. Scoreboards are a crucial aspect of gameplay and competition, and these functions provide insights and data for effective server management.
+
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `Int` | `data_bridge.getPlayerScore(playerName, objectiveName)` | Get Score from Scoreboard as integer |
@@ -131,6 +139,8 @@ data_bridge.getAllScoreboards()
 ````
 
 ### GameRules
+Manage and query game rules (gamerules) for specific worlds. Retrieve a list of all gamerules, get the value of a specific gamerule, and set a new value for a gamerule. Useful for controlling various game mechanics.
+
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `Map<String, Object>` | `data_bridge.getAllGamerules(worldName)` | Get all gamerules from world |
@@ -148,6 +158,8 @@ false
 ````
 
 ### World Control
+Control server environment settings such as weather and time. Set or query the current weather conditions, alter the time of day, create new worlds, and delete existing worlds. These functions offer control over the server's dynamic aspects.
+
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `function` | `data_bridge.setWeather(worldName, weatherType)` | Set Weather |
@@ -164,4 +176,25 @@ clear
 data_bridge.getTime(worldName)
 ````
 6000
+````
+
+### File Handling
+The Files class provides functionality for reading and writing data to different file formats, including YAML, JSON, XML, and TXT.
+
+| Type | Code    | Description                |
+| :-------- | :------- | :------------------------- |
+| `Object` | `data_bridge.queryData(filePath, fileType)` | Read Data from File |
+| `function` | `data_bridge.writeData(filePath, fileType, data)` | Write Data into File|
+
+**Supported File Types**
+- YAML
+- JSON
+- XML
+- TXT
+
+**Example**
+````
+# Write data to a JSON file
+json_data = {"key": "value"}
+data_bridge.writeData("/path/to/file.json", "JSON", json_data)
 ````
