@@ -1,4 +1,13 @@
-The DataBridge is still work in progress and will be integrated with version **0.7**. This can then be used within a Python script to get data directly from the server
+The DataBridge is still work in progress and will be integrated with version **0.7**. This can then be used within a Python script to get data directly from the server, execute commands or execute server-side actions.
+
+## Important Note: Accessing the DataBridge
+
+To utilize the functionality provided by the DataBridge in your Python script, it is crucial to include the following lines within your `main` function:
+
+```python
+def main(java_args):
+    # Access to DataBridge
+    data_bridge = java_args.getMember("dataBridge")
 
 ## Example usage
 ````
