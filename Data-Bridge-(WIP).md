@@ -21,6 +21,10 @@ def main(java_args):
     # Further actions with the received data
     print("Player Score:", player_score)
 
+ # Example: Set server MOTD
+    new_motd = "Welcome to the Server!"
+    data_bridge.setServerMotd(new_motd)
+
 ````
 
 ## List of available functions
