@@ -37,8 +37,6 @@ Access essential server information such as IP address, port, full address, onli
 | `List` | `data_bridge.getOnlinePlayers()` | Get online Players |
 | `String` | `data_bridge.getServerMotd()` | Get the Motd |
 | `function` | `data_bridge.setServerMotd(motd)` | Set the Motd |
-| `function` | `data_bridge.setServerMotd(motd)` | Run Command as Console |
-| `function` | `data_bridge.setServerMotd(motd)` | Run Command as Player |
 #### Example outputs
 data_bridge.getServerIP()
 ````
