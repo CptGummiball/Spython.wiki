@@ -20,28 +20,100 @@ def main(java_args):
 ### Server Data
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `String` | `data_bridge.getServerIP()` | Get ServerIP |
+| `String` | `data_bridge.getServerIP()` | Get Server IP |
+| `Int` | `data_bridge.getServerPort()` | Get Server Port |
+| `String` | `data_bridge.getServerAdress()` | Get Server full adress |
 | `List` | `data_bridge.getOnlinePlayers()` | Get online Players |
+#### Example outputs
+data_bridge.getServerIP()
+````
+123.456.789.012
+````
+data_bridge.getServerPort()
+````
+25565
+````
+data_bridge.getServerAdress()
+````
+123.456.789.012:25565
+````
+data_bridge.getOnlinePlayers()
+````
+[Player1, Player2, Player3]
+````
 
 ### Player Data
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `List<Double>` | `data_bridge.getPlayerPosition(String playerName)` | Get Player Postition |
-| `String` | `data_bridge.getPlayerGamemode(String playerName)` | Get Players Gamemode |
-| `double` | `data_bridge.getPlayerHealth(String playerName)` | Get Players Health |
-| `Int` | `data_bridge.getPlayerFoodLevel(String playerName)` | Get Players Food Level |
-| `float` | `data_bridge.getPlayerExperience(String playerName)` | Get Players EXP |
+| `List<Double>` | `data_bridge.getPlayerPosition(playerName)` | Get Player Postition |
+| `String` | `data_bridge.getPlayerGamemode(playerName)` | Get Players Gamemode |
+| `double` | `data_bridge.getPlayerHealth(playerName)` | Get Players Health |
+| `Int` | `data_bridge.getPlayerFoodLevel(playerName)` | Get Players Food Level |
+| `float` | `data_bridge.getPlayerExperience(playerName)` | Get Players EXP |
+#### Example outputs
+data_bridge.getPlayerPosition(playerName)
+````
+// X, Y, Z
+[123.45, 64.0, -789.0]
+````
+data_bridge.getPlayerGamemode(playerName)
+````
+SURVIVAL
+````
+data_bridge.getPlayerHealth(playerName)
+````
+20.0
+````
+data_bridge.getPlayerFoodLevel(playerName)
+````
+20
+````
+data_bridge.getPlayerExperience(playerName)
+````
+10.0
+````
 
 ### Inventories
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `List<String>` | `data_bridge.getPlayerInventoryItems(String playerName)` | Get Inventory as simple List without further data |
-| `List<ItemStack>` | `data_bridge.getPlayerInventoryData(String playerName)` | Get Inventory as ItemStack Data |
-| `List<String>` | `data_bridge.getPlayerInventoryNBT(String playerName)` | Get Inventory as NBT String |
+| `List<String>` | `data_bridge.getPlayerInventoryItems(playerName)` | Get Player Inventory as simple List without further data |
+| `List<ItemStack>` | `data_bridge.getPlayerInventoryData(playerName)` | Get Player Inventory as ItemStack Data |
+| `List<String>` | `data_bridge.getPlayerInventoryNBT(playerName)` | Get Player Inventory as NBT String |
+| `List<String>` | `data_bridge.getChestInventoryItems(x, y, z, worldName)` | Get Chest Inventory as simple List without further data |
+| `List<ItemStack>` | `data_bridge.getChestInventoryData(x, y, z, worldName)` | Get Player Inventory as ItemStack Data |
+| `List<String>` | `data_bridge.getChestInventoryNBT(x, y, z, worldName)` | Get Chest as NBT String |
+#### Example outputs
+data_bridge.getPlayerInventoryItems(playerName) | data_bridge.getChestInventoryItems(x, y, z, worldName)
+````
+DIAMOND_SWORD
+AIR
+IRON_CHESTPLATE
+````
+data_bridge.getPlayerInventoryData(playerName) | data_bridge.getChestInventoryData(x, y, z, worldName)
+````
+Material=Diamond Sword, Amount=1
+AIR
+Material=Iron Chestplate, Amount=1
+````
+data_bridge.getPlayerInventoryNBT(playerName) | data_bridge.getChestInventoryNBT(x, y, z, worldName)
+````
+{amount=1, type=DIAMOND_SWORD, meta={...}}
+{}
+{amount=1, type=IRON_CHESTPLATE, meta={...}}
+````
 
 ### Scoreboards
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `Int` | `data_bridge.getPlayerScore(String playerName, String objectiveName)` | Get Score from Scoreboard |
-
+| `Int` | `data_bridge.getPlayerScore(playerName, objectiveName)` | Get Score from Scoreboard as integer |
+| `Int` | `data_bridge.getAllScoreboards()` | Get a List of all Scoreboards |
+#### Example outputs
+data_bridge.getPlayerScore(playerName, objectiveName)
+````
+50
+````
+data_bridge.getAllScoreboards()
+````
+[Scoreboard1, Scoreboard2, Scoreboard3]
+````
 
