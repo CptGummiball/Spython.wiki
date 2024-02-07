@@ -16,6 +16,7 @@ def main(java_args):
 ````
 
 ## List of available functions
+**NOTE:**  _Unlike other types that focus on data retrieval, the "function" type is intended to execute server-side actions. These actions can range from changing the weather, altering time, or performing other dynamic functionalities._
 
 ### Server Data
 | Type | Code    | Description                |
