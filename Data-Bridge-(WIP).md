@@ -15,12 +15,10 @@ def main(java_args):
     # Access to DataBridge
     data_bridge = java_args.getMember("dataBridge")
 
-    # Example: Get a player's score (Fictional function, PlayerScore is not integrated)
-    player_score = data_bridge.getPlayerScore(player)
+ # Example: Get a player inventory as NBT Data
+    player = "player1"
+    player_iventorynbt = data_bridge.getPlayerInventoryNBT(player)
     
-    # Further actions with the received data
-    print("Player Score:", player_score)
-
  # Example: Set server MOTD
     new_motd = "Welcome to the Server!"
     data_bridge.setServerMotd(new_motd)
