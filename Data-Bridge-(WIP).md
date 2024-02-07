@@ -8,10 +8,9 @@ To utilize the functionality provided by the DataBridge in your Python script, i
 def main(java_args):
     # Access to DataBridge
     data_bridge = java_args.getMember("dataBridge")
-
-## Example usage
 ````
-
+## Example usage
+````python
 def main(java_args):
     # Access to DataBridge
     data_bridge = java_args.getMember("dataBridge")
