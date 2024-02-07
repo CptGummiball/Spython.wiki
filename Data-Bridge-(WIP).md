@@ -179,7 +179,7 @@ data_bridge.getTime(worldName)
 ````
 
 ### File Handling
-The Files class provides functionality for reading and writing data to different file formats, including YAML, JSON, XML, and TXT.
+The Files class offers functionality for reading and writing data in various file formats such as YAML, JSON, XML, and TXT. It serves as an alternative to what Python already provides, aiming to complement basic file operations. For more complex file processing, consider utilizing Python code instead of these function calls.
 
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
