@@ -29,6 +29,8 @@ Access essential server information such as IP address, port, full address, onli
 | `List` | `data_bridge.getOnlinePlayers()` | Get online Players |
 | `String` | `data_bridge.getServerMotd()` | Get the Motd |
 | `function` | `data_bridge.setServerMotd(motd)` | Set the Motd |
+| `function` | `data_bridge.setServerMotd(motd)` | Run Command as Console |
+| `function` | `data_bridge.setServerMotd(motd)` | Run Command as Player |
 #### Example outputs
 data_bridge.getServerIP()
 ````
@@ -198,3 +200,11 @@ The Files class offers functionality for reading and writing data in various fil
 json_data = {"key": "value"}
 data_bridge.writeData("/path/to/file.json", "JSON", json_data)
 ````
+
+### Run Commands
+These functions execute commands as the console or as a specific player.
+**Note:** _"/" Not needed_
+| Type | Code    | Description                |
+| :-------- | :------- | :------------------------- |
+| `function` | `data_bridge.executeConsoleCommand(command)` | Run Command as Console |
+| `function` | `data_bridge.executePlayerCommand(playerName, command)` | Run Command as Player |
