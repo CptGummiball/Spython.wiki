@@ -117,3 +117,19 @@ data_bridge.getAllScoreboards()
 [Scoreboard1, Scoreboard2, Scoreboard3]
 ````
 
+### GameRules
+| Type | Code    | Description                |
+| :-------- | :------- | :------------------------- |
+| `Map<String, Object>` | `data_bridge.data_bridge.getAllGamerules(worldName)` | Get all gamerules from world |
+| `Object` | `data_bridge.getGamerule(worldName, gamerule)` | Get a gamerule from world|
+| `function` | `data_bridge.setGamerule(worldName, gamerule, value)` | Set a gamerule for world (boolean or int) |
+#### Example outputs
+data_bridge.data_bridge.getAllGamerules(worldName)
+````
+{doMobSpawning=true, doDaylightCycle=false, keepInventory=false, ...}
+````
+data_bridge.getGamerule(worldName, gamerule)
+````
+// true, false or int
+false
+````
