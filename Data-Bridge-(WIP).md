@@ -21,6 +21,7 @@ def main(java_args):
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
 | `String` | `data_bridge.getServerIP()` | Get ServerIP |
+| `Int` | `data_bridge.getPlayerScore(String playerName, String objectiveName)` | Get Score from Scoreboard |
 
 
 
