@@ -1,4 +1,4 @@
-The DataBridge is still work in progress and will be integrated with version 0.7. This can then be used within a Python script to get data directly from the server
+The DataBridge is still work in progress and will be integrated with version **0.7**. This can then be used within a Python script to get data directly from the server
 
 ## Example usage
 ````
