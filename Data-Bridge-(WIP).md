@@ -24,6 +24,8 @@ def main(java_args):
 | `Int` | `data_bridge.getServerPort()` | Get Server Port |
 | `String` | `data_bridge.getServerAdress()` | Get Server full adress |
 | `List` | `data_bridge.getOnlinePlayers()` | Get online Players |
+| `String` | `data_bridge.getServerMotd()` | Get the Motd |
+| `function` | `data_bridge.setServerMotd(motd)` | Set the Motd |
 #### Example outputs
 data_bridge.getServerIP()
 ````
@@ -41,6 +43,10 @@ data_bridge.getOnlinePlayers()
 ````
 [Player1, Player2, Player3]
 ````
+data_bridge.getServerMotd()
+````
+Best Server ever!!!
+````
 
 ### Player Data
 | Type | Code    | Description                |
@@ -50,6 +56,12 @@ data_bridge.getOnlinePlayers()
 | `double` | `data_bridge.getPlayerHealth(playerName)` | Get Players Health |
 | `Int` | `data_bridge.getPlayerFoodLevel(playerName)` | Get Players Food Level |
 | `float` | `data_bridge.getPlayerExperience(playerName)` | Get Players EXP |
+| `function` | `data_bridge.teleportPlayer(playerName,x, y, z, worldName)` | Teleport Player to coords |
+| `function` | `data_bridge.teleportPlayerToPlayer(playerName, targetPlayerName)` | Teleport Player to Player |
+| `function` | `data_bridge.teleportAllPlayers(x, y, z, worldName)` | Teleport all Players to coords |
+| `function` | `data_bridge.teleportAllPlayersToPlayer(targetPlayerName)` | Teleport all Players to Player |
+| `function` | `data_bridge.kickPlayer(playerName, kickMessage)` | Kick Player |
+| `function` | `data_bridge.banPlayer(playerName, banMessage)` | Ban Player |
 #### Example outputs
 data_bridge.getPlayerPosition(playerName)
 ````
@@ -120,11 +132,11 @@ data_bridge.getAllScoreboards()
 ### GameRules
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `Map<String, Object>` | `data_bridge.data_bridge.getAllGamerules(worldName)` | Get all gamerules from world |
+| `Map<String, Object>` | `data_bridge.getAllGamerules(worldName)` | Get all gamerules from world |
 | `Object` | `data_bridge.getGamerule(worldName, gamerule)` | Get a gamerule from world|
 | `function` | `data_bridge.setGamerule(worldName, gamerule, value)` | Set a gamerule for world (boolean or int) |
 #### Example outputs
-data_bridge.data_bridge.getAllGamerules(worldName)
+data_bridge.getAllGamerules(worldName)
 ````
 {doMobSpawning=true, doDaylightCycle=false, keepInventory=false, ...}
 ````
@@ -132,4 +144,23 @@ data_bridge.getGamerule(worldName, gamerule)
 ````
 // true, false or int
 false
+````
+
+### World Control
+| Type | Code    | Description                |
+| :-------- | :------- | :------------------------- |
+| `function` | `data_bridge.setWeather(worldName, weatherType)` | Set Weather |
+| `String` | `data_bridge.getWeather(worldName)` | Get Weather |
+| `function` | `data_bridge.setTime(worldName, time)` | Set Time |
+| `long` | `data_bridge.getTime(worldName)` | Get Time |
+| `function` | `data_bridge.createWorld(worldName, worldType, environment)` | Create World |
+| `function` | `data_bridge.deleteWorld(worldName)` | Delete World |
+#### Example outputs
+data_bridge.getWeather(worldName)
+````
+clear
+````
+data_bridge.getTime(worldName)
+````
+6000
 ````
