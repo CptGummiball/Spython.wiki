@@ -1,4 +1,4 @@
-The DataBridge is still work in progress and will be integrated with version **0.7**. This can then be used within a Python script to get data directly from the server, execute commands or execute server-side actions.
+The DataBridge is still a work in progress and is integrated from version 0.7. The DataBridge can be used within a Python script to retrieve data directly from the server, execute commands, or perform server-side actions.
 
 ## Important Note: Accessing the DataBridge
 
