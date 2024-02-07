@@ -20,7 +20,7 @@ def main(java_args):
 
 | Type | Code    | Description                |
 | :-------- | :------- | :------------------------- |
-| `api_key` | `data_bridge.getServerIP()` | Get ServerIP |
+| `String` | `data_bridge.getServerIP()` | Get ServerIP |
 
 
 
