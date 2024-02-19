@@ -17,7 +17,7 @@ def main(java_args):
 
  # Example: Get a player inventory as NBT Data
     player = "player1"
-    player_iventorynbt = data_bridge.getPlayerInventoryNBT(player)
+    player_inventorynbt = data_bridge.getPlayerInventoryNBT(player)
     
  # Example: Set server MOTD
     new_motd = "Welcome to the Server!"
